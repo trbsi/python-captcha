@@ -1,0 +1,5 @@
+*
+!.gitignore
+!downloaded_images
+!processed_images
+!README.md
